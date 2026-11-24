@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Uncooperative Lens</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>The Uncooperative Lens</h1>
+    <p class="subtitle">Exploring Frictional Focus & Agency</p>
+  </header>
+
+  <main class="stage-container">
+    <div id="stage" class="stage" tabindex="0" role="region" aria-label="Interactive image canvas with uncooperative lens">
+      <!-- Blurred background layer -->
+      <div id="blur-layer" class="canvas-layer blur-layer" aria-hidden="true"></div>
+      
+      <!-- Sharpened top layer (clipped by dynamic mask) -->
+      <div id="sharp-layer" class="canvas-layer sharp-layer" aria-hidden="true"></div>
+
+      <!-- Lens Reticle Overlay -->
+      <div id="lens-reticle" class="lens-reticle" aria-hidden="true">
+        <div id="fog-overlay" class="fog-overlay"></div>
+        <div id="lens-label" class="lens-label">CLEAR</div>
+      </div>
+    </div>
+
+    <!-- Controls Panel -->
+    <section class="controls-panel">
+      <div class="mode-selection">
+        <label for="mode-toggle"><strong>Mode:</strong></label>
+        <button id="mode-toggle" class="btn" type="button">Switch to Condition B (Free Focus)</button>
+      </div>
+
+      <div class="action-buttons">
+        <button id="reset-btn" class="btn btn-secondary" type="button">Reset Stage</button>
+      </div>
+    </section>
+
+    <!-- Accessible Instructions -->
+    <section class="instructions">
+      <h2>Controls & Navigation</h2>
+      <ul>
+        <li><strong>Mouse / Touch:</strong> Drag gently across the image to inspect details. Moving too fast will fog the lens.</li>
+        <li><strong>Keyboard:</strong> Focus on the stage and use <strong>Arrow Keys</strong> to move. Hold <strong>Shift</strong> for fine micro-steps.</li>
+        <li><strong>Status Signal:</strong> The lens boundary and text label indicate clarity and fog level without relying solely on color.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
