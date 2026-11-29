@@ -165,39 +165,39 @@ const GALLERY = {
   ],
   art: [
     {
-      src: "art/art2.JPG",
+      src: "art/art2.jpg",
       "title": "Blooming - November 5, 2023",
     },
     {
-      src: "art/art3.JPG",
+      src: "art/art3.jpg",
       title: "Blossoming Soul - November 5, 2023",
     },
     {
-      src: "art/art4.JPG",
+      src: "art/art4.jpg",
       title: "Mazing - May 26, 2023",
     },
     {
-      src: "art/art5.JPG",
+      src: "art/art5.jpg",
       title: "Cycling Through the Mind - May 1, 2023",
     },
     {
-      src: "art/art6.JPG",
+      src: "art/art6.jpg",
       title: "A Different Angle - June 20, 2022",
     },
     {
-      src: "art/art7.JPG",
+      src: "art/art7.jpg",
       title: "Seeing Through the Crystal - August 13, 2023",
     },
     {
-      src: "art/art8.JPG",
+      src: "art/art8.jpg",
       title: "Crahing - November 3, 2022",
     },
     {
-      src: "art/art9.JPG",
+      src: "art/art9.jpg",
       title: "Pieces - August 28, 2022",
     },
     {
-      src: "art/art10.JPG",
+      src: "art/art10.jpg",
       title: "Lensed - April 27, 2023",
     }
   ]
