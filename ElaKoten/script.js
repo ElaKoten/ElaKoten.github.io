@@ -177,10 +177,6 @@ const GALLERY = {
       title: "Mazing - May 26, 2023",
     },
     {
-      src: "art/art5.JPG",
-      title: "Cycling Through the Mind - May 1, 2023",
-    },
-    {
       src: "art/art6.JPG",
       title: "A Different Angle - June 20, 2022",
     },
