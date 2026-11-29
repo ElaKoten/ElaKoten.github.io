@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Sand · Ela Köten</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.sand-top{position:sticky;top:0;z-index:30;height:var(--hh);display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:0 clamp(14px,3vw,36px);background:rgba(5,5,5,.88);backdrop-filter:blur(8px);border-bottom:1px solid #2a2724}
+.sand-top .mark{justify-self:start}
+.sand-center{justify-self:center;font:600 13px var(--f1);letter-spacing:.04em}
+.sand-top .lang{justify-self:end}
+#sand-page{min-height:calc(100svh - var(--hh));padding-top:clamp(48px,8vw,110px)}
+#sand-page h1{font:800 clamp(2rem,6vw,4.5rem)/1 var(--f1);letter-spacing:-.02em}
+#sand-page .sub{margin:12px 0 34px;max-width:56ch}
+#sand-page .sandgrid{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+#plate{width:min(100%,420px);aspect-ratio:1;display:block;background:#050505;border:1px solid #2a2724}
+#strip{display:flex;flex-direction:column;width:140px;min-height:140px;background:#050505;border:1px solid #2a2724}
+#strip canvas{width:140px;height:140px;display:block}
+.sandrow{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.sandrow label{font:12px var(--mono);color:var(--dim)}
+#song{font:600 15px var(--f2);background:var(--ink);color:var(--bone);border:2px solid var(--bone);padding:11px 14px;min-width:min(100%,280px)}
+.wavehint{font:13px/1.5 var(--mono);color:var(--dim);margin-bottom:10px;max-width:70ch}
+#sandinfo{font:13px/1.5 var(--mono);color:var(--dim);margin-top:16px;min-height:3em}
+.sand-footer{padding:24px clamp(14px,3vw,36px);border-top:1px solid #2a2724;color:var(--dim);font-size:13px}
+@media(max-width:520px){.sand-top{grid-template-columns:1fr 1fr 1fr}.sand-center{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="sand-top">
+ <a class="mark" href="index.html" aria-label="Ela Köten, back to the main site"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="16" cy="16" r="2.5" fill="currentColor" stroke="none"/><circle cx="16" cy="16" r="8" stroke-dasharray="3 3"/><circle cx="16" cy="16" r="14" stroke-dasharray="1 5"/></svg><span>Ela Köten</span></a>
+ <div class="sand-center" aria-label="Sand">Sand</div>
+ <select class="lang" id="lang" aria-label="Language / Dil / Язык"><option value="en">EN</option><option value="tr">TR</option><option value="ru">RU</option></select>
+</header>
+<main id="sand-page" class="sec">
+ <h1>Sand</h1>
+ <p class="sub">Type a song name. Its title shakes a plate and the sand settles on the quiet lines. Or play the song on YouTube and let the page listen to it.</p>
+ <div class="sandrow">
+  <label for="song">Song name</label><input id="song" type="text" maxlength="60" autocomplete="off" placeholder="Black Milk">
+  <button class="btn" id="shake" type="button">Shake the plate</button>
+  <a class="btn" id="findyt" href="https://www.youtube.com/" target="_blank" rel="noopener">Find on YouTube</a>
+  <button class="btn" id="micbtn" type="button">Listen with microphone</button>
+  <button class="btn" id="stoplisten" type="button" hidden>Stop listening</button>
+ </div>
+ <p class="wavehint">Audio is analysed in your browser. It is never recorded or uploaded.</p>
+ <div class="sandgrid"><canvas id="plate" width="420" height="420" role="img" aria-label="Sand settling on a vibrating plate"></canvas><div class="stripwrap"><div id="strip"></div><button class="btn" id="savestrip" type="button" hidden>Save strip as PNG</button></div></div>
+ <p id="sandinfo" role="status">Type a song name, then shake the plate.</p>
+</main>
+<footer class="sand-footer">Ela Köten · <a href="index.html">Return to the main site</a></footer>
+<script src="https://unpkg.com/meyda/dist/web/meyda.min.js"></script>
+<script src="sand.js"></script>
+</body>
+</html>
