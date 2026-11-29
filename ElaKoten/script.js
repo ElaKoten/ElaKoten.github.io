@@ -163,8 +163,7 @@ const GALLERY = {
       title: "Orbit Culture - July 24, 2026",
     }
   ],
-  
- art: [
+  art: [
     {
       src: "art/art2.jpg",
       "title": "Blooming - November 5, 2023",
