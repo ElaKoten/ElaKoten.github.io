@@ -190,7 +190,7 @@ const GALLERY = {
     },
     {
       src: "art/art8.JPG",
-      title: "Crahing - November 3, 2022",
+      title: "Crashing - November 3, 2022",
     },
     {
       src: "art/art9.JPG",
